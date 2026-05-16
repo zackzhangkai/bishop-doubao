@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>豆包大模型 2026 最新能力 | Doubao AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#10B981',
+                        dark: '#1F2937',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .card-hover {
+                @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-dark">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-20 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold mb-4">豆包大模型 2026</h1>
+            <p class="text-[clamp(1.2rem,2vw,1.5rem)] opacity-90 max-w-3xl mx-auto">
+                字节跳动出品的新一代全模态大模型系列，更强能力、更低价格、更易落地
+            </p>
+            <div class="mt-10 flex flex-wrap justify-center gap-6">
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3">
+                    <div class="text-3xl font-bold">120万亿</div>
+                    <div class="text-sm opacity-80">日均 Tokens 使用量</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3">
+                    <div class="text-3xl font-bold">0.15元起</div>
+                    <div class="text-sm opacity-80">百万输入 Tokens</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg px-6 py-3">
+                    <div class="text-3xl font-bold">500万</div>
+                    <div class="text-sm opacity-80">全网最高初始 TPM</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Core Capabilities -->
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-center mb-16">核心能力</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-xl p-8 shadow-md card-hover">
+                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-primary text-2xl mb-6">
+                    <i class="fa fa-cubes"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">全模态支持</h3>
+                <p class="text-gray-600">
+                    覆盖文本、图像、视频、音频、实时语音等所有主流交互场景，支持多模态输入输出，满足复杂业务需求。
+                </p>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white rounded-xl p-8 shadow-md card-hover">
+                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-secondary text-2xl mb-6">
+                    <i class="fa fa-code"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">专项代码优化</h3>
+                <p class="text-gray-600">
+                    Doubao-Seed-2.0-Code 模型专项优化，支持 30+ 编程语言，代码生成准确率较上一代提升 40%，支持复杂代码库理解。
+                </p>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white rounded-xl p-8 shadow-md card-hover">
+                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center text-purple-600 text-2xl mb-6">
+                    <i class="fa fa-file-text-o"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">长上下文窗口</h3>
+                <p class="text-gray-600">
+                    最高支持 128K 上下文窗口，可一次性处理数十万字长文档、全量代码库，无需额外分片处理，大幅提升工作效率。
+                </p>
+            </div>
+            <!-- Card 4 -->
+            <div class="bg-white rounded-xl p-8 shadow-md card-hover">
+                <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center text-yellow-600 text-2xl mb-6">
+                    <i class="fa fa-bolt"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">超高推理速度</h3>
+                <p class="text-gray-600">
+                    全网最高 500 万 TPM 初始限流，推理延迟低至毫秒级，支持高并发大规模业务落地，无需排队扩容。
+                </p>
+            </div>
+            <!-- Card 5 -->
+            <div class="bg-white rounded-xl p-8 shadow-md card-hover">
+                <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center text-red-600 text-2xl mb-6">
+                    <i class="fa fa-rmb"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">极致性价比</h3>
+                <p class="text-gray-600">
+                    最低 0.15 元 / 百万输入 Tokens，成本仅为海外同能力模型的 1/50，大幅降低大规模使用的成本门槛。
+                </p>
+            </div>
+            <!-- Card 6 -->
+            <div class="bg-white rounded-xl p-8 shadow-md card-hover">
+                <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600 text-2xl mb-6">
+                    <i class="fa fa-language"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">中文原生优化</h3>
+                <p class="text-gray-600">
+                    针对中文语境深度优化，对网络热词、地方方言、专业领域术语理解准确率远超海外模型，更适合中国市场场景。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-center mb-16">主流大模型对比</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full border-collapse rounded-lg overflow-hidden shadow-md">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="px-6 py-4 text-left font-semibold">模型</th>
+                            <th class="px-6 py-4 text-left font-semibold">输入价格（元/百万Tokens）</th>
+                            <th class="px-6 py-4 text-left font-semibold">上下文长度</th>
+                            <th class="px-6 py-4 text-left font-semibold">中文能力</th>
+                            <th class="px-6 py-4 text-left font-semibold">多模态支持</th>
+                            <th class="px-6 py-4 text-left font-semibold">代码能力</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-200">
+                            <td class="px-6 py-4 font-medium">GPT-4o</td>
+                            <td class="px-6 py-4">~35</td>
+                            <td class="px-6 py-4">128K</td>
+                            <td class="px-6 py-4">良好</td>
+                            <td class="px-6 py-4">✅ 是</td>
+                            <td class="px-6 py-4">优秀</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 bg-gray-50">
+                            <td class="px-6 py-4 font-medium">Claude 3 Sonnet</td>
+                            <td class="px-6 py-4">~25</td>
+                            <td class="px-6 py-4">200K</td>
+                            <td class="px-6 py-4">良好</td>
+                            <td class="px-6 py-4">✅ 是</td>
+                            <td class="px-6 py-4">良好</td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="px-6 py-4 font-medium">DeepSeek V3</td>
+                            <td class="px-6 py-4">~1</td>
+                            <td class="px-6 py-4">128K</td>
+                            <td class="px-6 py-4">优秀</td>
+                            <td class="px-6 py-4">✅ 是</td>
+                            <td class="px-6 py-4">优秀</td>
+                        </tr>
+                        <tr class="bg-blue-50 border-b border-gray-200">
+                            <td class="px-6 py-4 font-bold text-primary">豆包 2.0 Pro</td>
+                            <td class="px-6 py-4 font-bold text-primary">~0.8</td>
+                            <td class="px-6 py-4">128K</td>
+                            <td class="px-6 py-4 font-bold text-primary">极佳</td>
+                            <td class="px-6 py-4">✅ 是</td>
+                            <td class="px-6 py-4">优秀</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Access Info -->
+    <section class="py-20 px-6 max-w-4xl mx-auto">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-center mb-10">API 接入方式</h2>
+        <div class="bg-white rounded-xl p-8 shadow-md">
+            <p class="text-gray-700 mb-6">
+                豆包大模型通过火山引擎「火山方舟」平台提供 API 服务，完全兼容 OpenAI API 格式，开发者仅需修改一行代码即可无缝迁移现有业务。
+            </p>
+            <div class="bg-gray-900 text-gray-100 p-6 rounded-lg font-mono text-sm overflow-x-auto">
+                <pre>import openai
+
+client = openai.OpenAI(
+    api_key="你的火山方舟API_KEY",
+    base_url="https://ark.cn-beijing.volces.com/api/v3",
+)
+
+response = client.chat.completions.create(
+    model="doubao-seed-2.0-pro",
+    messages=[{"role": "user", "content": "你好，豆包！"}]
+)
+print(response.choices[0].message.content)</pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-10 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="opacity-80 mb-2">信息来源：火山引擎豆包大模型官方文档</p>
+            <p class="opacity-60 text-sm">页面制作：test-bishop Profile，代号：bishop</p>
+        </div>
+    </footer>
+</body>
+</html>
